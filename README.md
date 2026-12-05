@@ -10,6 +10,7 @@
 - [SEO и структура сайта](SEO.md)
 - [Порядок разработки](DEVELOPMENT-PROCESS.md)
 - [Архитектурные принципы](ARCHITECTURE.md)
+- [Дизайн, адаптивность и UX](DESIGN-UX.md)
 - [Управление документацией](DOCUMENTATION.md)
 
 ## Вход в проект
