@@ -7,6 +7,7 @@
 ## Документы
 - [Регламент работы ИИ](AI-WORKFLOW.md)
 - [Маркетинговые исследования](MARKET-RESEARCH.md)
+- [SEO и структура сайта](SEO.md)
 - [Порядок разработки](DEVELOPMENT-PROCESS.md)
 - [Архитектурные принципы](ARCHITECTURE.md)
 - [Управление документацией](DOCUMENTATION.md)
